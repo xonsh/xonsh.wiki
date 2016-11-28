@@ -2,6 +2,7 @@
 * **`$SPAM`**: Get the env var `SPAM`
 * **`${...}`**: Get the entire environment (as a dict like object)
 * **`${'SP'+'AM'}`**: Get the env var from an expression (eg, `SPAM`)
+* **`$ARG0`, `$ARG1`, ... `$ARGS`**: Script arguments
 * [Xonsh Environment Variables](http://xon.sh/envvars.html)
 
 ## Environment variable types
