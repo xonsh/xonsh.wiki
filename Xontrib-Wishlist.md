@@ -1,0 +1,6 @@
+This is simply a list of things we wish existed as a xontrib.
+
+* Gitsome-style rich git(hub) client
+* Timeout context manager--will kill a `with` block if it takes too long
+* Macros to run a command in a specific container
+* Tools to go between `namedtuple` and shell-style tables
