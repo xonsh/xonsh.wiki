@@ -6,3 +6,4 @@ This is simply a list of things we wish existed as a xontrib.
 * Tools to go between `namedtuple` and shell-style tables
 * Able to use a `find`-like call as an iterable
 * `touch` and `rm` like xoreutils
+* [Keep](https://github.com/OrkoHunter/keep) (With PTK keyboard shortcut)
