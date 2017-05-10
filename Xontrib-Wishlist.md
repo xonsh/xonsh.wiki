@@ -7,3 +7,4 @@ This is simply a list of things we wish existed as a xontrib.
 * Able to use a `find`-like call as an iterable
 * `touch` and `rm` like xoreutils
 * [Keep](https://github.com/OrkoHunter/keep) (With PTK keyboard shortcut)
+* Display docstring of python class/method/function being typed into xonsh prompt, like ptpython
