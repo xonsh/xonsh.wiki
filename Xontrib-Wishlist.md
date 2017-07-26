@@ -8,3 +8,4 @@ This is simply a list of things we wish existed as a xontrib.
 * `touch` and `rm` like xoreutils
 * [Keep](https://github.com/OrkoHunter/keep) (With PTK keyboard shortcut)
 * Display docstring of python class/method/function being typed into xonsh prompt, like ptpython
+* udisks notifications and easy access
