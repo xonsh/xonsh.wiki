@@ -2,8 +2,8 @@
 * **`$SPAM`**: Get the env var `SPAM`
 * **`${...}`**: Get the entire environment (as a dict like object)
 * **`${'SP'+'AM'}`**: Get the env var from an expression (eg, `SPAM`)
-* **`$ARG0`, `$ARG1`, ... `$ARG9`**: Script command line argument at index n, ex: run ``xsh myscript.xsh hello world`` then `$ARG2` will contain `'hello'`.
-* **`$ARGS`**: List of all command line parameter arguments, ex: run ``xsh myscript.xsh hello world`` then `$ARGS` will contain something like `['/path/to/xsh', 'myscript.xsh', 'hello', 'world']`.
+* **`$ARG0`, `$ARG1`, ... `$ARG9`**: Script command line argument at index n, ex:  run `xsh myscript.xsh hello world` then `$ARG1` will contain `'hello'`.
+* **`$ARGS`**: List of all command line parameter arguments, ex: create `myscript.xsh` containing `print($ARGS)`, run ``xonsh myscript.xsh hello world``, and you will get `['myscript.xsh', 'hello', 'world']` as output.
 * [Xonsh Environment Variables](http://xon.sh/envvars.html)
 
 ## Environment variable types
