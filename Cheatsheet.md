@@ -38,11 +38,23 @@
 >>> COMMAND1 e>o < input.txt | COMMAND2 > output.txt e>> errors.txt
 ```
 
+# Strings
+
+* **`"foo"`**: Regular string: backslash escapes
+* **`f"foo"`**: Formatted string: brace substitutions, backslash escapes
+* **`r"foo"`**: Raw string: unmodified
+* **`p"foo"`**: Path string: backslash escapes, envvar substitutions, returns `Path`
+* **`pr"foo"`**: Raw Path string: envvar substitutions, returns `Path`
+* **`pf"foo"`**: Formatted Path string: backslash escapes, brace substitutions, envvar substitutions, returns `Path`
+* **`fr"foo"`**: Raw Formatted string: brace substitutions
+
 # Globbing
 * Shell-like globs: Default in subprocess
-* **`` `re` ``**: Glob by regular expression (Python and Subprocess)
+* **`` `re` ``**, **`` r`re` ``**: Glob by regular expression (Python and Subprocess)
 * **``g`glob` ``**: Glob by wildcard (Python and Subprocess)
 * **``@spam`egg` ``**: Glob by custom function `spam(s)` (Python and Subprocess)
+* **`` pr`re` ``**: Glob by regular expression, returning `Path` instances
+* **``pg`glob` ``**: Glob by wildcard, returning `Path` instances
 
 # Help
 * **`?`**: regular help, inline
