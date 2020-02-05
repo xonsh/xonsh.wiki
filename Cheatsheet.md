@@ -13,10 +13,10 @@
 # Subprocess
 
 * **`$()`**: Captures output, returns stdout
-* **`!()`**: Captures output, returns [CompletedCommand](http://xon.sh/api/proc.html#xonsh.proc.CompletedCommand)
+* **`!()`**: Captures output, returns [CommandPipeline](http://xon.sh/api/proc.html#xonsh.proc.CommandPipeline)
   (Truthy if successful, compares to integers, iterates over lines of stdout)
 * **`$[]`**: Output passed, returns `None`
-* **`![]`**: Output passed, returns [CompletedCommand](http://xon.sh/api/proc.html#xonsh.proc.CompletedCommand)
+* **`![]`**: Output passed, returns [CommandPipeline](http://xon.sh/api/proc.html#xonsh.proc.CommandPipeline)
 * **`@()`**: Evaluate Python. `str` (not split), sequence, or callable (in the same form as callable aliases)
 * **`@$()`**: Execute and split
 
