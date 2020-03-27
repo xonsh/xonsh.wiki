@@ -58,7 +58,7 @@
 
 # Help
 * **`?`**: regular help, inline
-* **`??`**: regular superhelp, inline
+* **`??`**: superhelp, inline
 
 # Builtins
 * **`compilex()`**:
@@ -74,6 +74,3 @@
 Forms:
 * **`(args, stdin=None)`**: Strings, return `None`, `stdout`, or `stdout, stderr, return_value`
 * **`(args, stdin, stdout, stderr)`**: file-like, return `return_value`
-
-# Read Command Line Arguments
-* **`import sys; print(sys.argv)`**: gets you the arguments used to start xonsh, identical to python.
