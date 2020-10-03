@@ -8,7 +8,6 @@
 
 ## Environment variable types
 * **`$\w*PATH`**: list of strings
-* **`$\w*DIRS`**: list of strings
 
 # Subprocess
 
